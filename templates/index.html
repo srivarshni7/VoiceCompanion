@@ -1,0 +1,94 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VoiceCompanion</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div class="app">
+    <header>
+        <div class="logo">VoiceCompanion</div>
+        <span class="tag">VOICE-FIRST ASSISTANT</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="eyebrow">YOUR VOICE. YOUR ACCESS.</div>
+            <h1>Forms made<br><span>simple by voice.</span></h1>
+            <p>Speak naturally. I'll help you complete your form, one question at a time.</p>
+        </section>
+
+        <section class="panel">
+            <div id="formSection">
+                <div class="topline">
+                    <div>
+                        <h2>Scholarship application</h2>
+                        <p class="muted">Let's complete your details together.</p>
+                    </div>
+                    <select id="language">
+                        <option value="en">English</option>
+                        <option value="ta">Tamil</option>
+                    </select>
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress-info">
+                        <span id="progressText">1 / 7</span>
+                        <span id="progressPercent">14%</span>
+                    </div>
+                    <div class="progress-track">
+                        <div id="progress" class="progress"></div>
+                    </div>
+                </div>
+
+                <div class="assistant">
+                    <div class="avatar">VC</div>
+                    <div>
+                        <span class="muted small">VOICECOMPANION</span>
+                        <div id="message" class="message">
+                            Welcome! Let's complete your scholarship application.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="question-area">
+                    <label id="question" for="answer">What is your full name?</label>
+                    <input id="answer" type="text" placeholder="Speak or type your answer...">
+
+                    <div class="actions">
+                        <button id="speakBtn" class="mic" type="button">Speak</button>
+                        <button id="nextBtn" class="primary" type="button">Next</button>
+                    </div>
+
+                    <p id="status" class="status">You can speak or type your answer.</p>
+                </div>
+            </div>
+
+            <div id="reviewSection" class="review hidden">
+                <h2>Review your application</h2>
+                <p class="muted">Check your answers before downloading.</p>
+
+                <div id="reviewContent"></div>
+
+                <div class="actions">
+                    <button id="backBtn" class="secondary" type="button">Back</button>
+                    <button id="downloadBtn" class="primary" type="button">Download PDF</button>
+                </div>
+                <p id="status" class="status"></p>
+            </div>
+        </section>
+
+        <div class="footer-note">
+            Your answers are used to generate your form summary.
+        </div>
+    </main>
+</div>
+
+<script src="/static/js/script.js"></script>
+</body>
+</html>
+
+
+
